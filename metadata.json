@@ -1,0 +1,6 @@
+{
+  "name": "SoapKit",
+  "description": "A minimalist REST and SOAP API testing workbench with collections, history, syntax-highlighted responses, and cURL export.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
